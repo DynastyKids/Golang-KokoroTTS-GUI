@@ -1,0 +1,38 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large model and voice files
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+
+# Generated audio and application binaries
+output/
+*.wav
+*.mp3
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local build and editor files
+gui-src/KokoroTTS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+history.json
+.history-*.tmp
+
+runtime/
+
+# Legacy Python rollback files
+/gui-src-python-backup/
+/speak.py
+/worker.py
+/requirements-lock.txt

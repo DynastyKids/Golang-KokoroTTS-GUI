@@ -1,0 +1,10 @@
+//go:build windows
+
+package native
+
+import (
+	"os/exec"
+	"syscall"
+)
+
+func hideProcess(c *exec.Cmd) { c.SysProcAttr = &syscall.SysProcAttr{HideWindow: true} }
